@@ -1,0 +1,56 @@
+{
+  "name": "agh-desktop-client-ui",
+  "version": "0.1.0",
+  "description": "Desktop repair knowledge for the harness: the repair-mode manual and six bilingual incident playbooks as one skill with bundled references.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-desktop-client-ui/main",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Desktop repair",
+          "summary": "Repair-mode manual and six bilingual incident playbooks, bundled as a skill.",
+          "description": "Registers the desktop-repair skill with the evidence-first repair manual and the six incident playbooks (plugin load failures, package damage, Windows EPERM symlinks, corrupt overlays, startup timeouts, presets that fail to mount).",
+          "locales": {
+            "zh-CN": {
+              "displayName": "桌面修复",
+              "summary": "修复模式手册与六类双语故障处置，作为技能随包提供。",
+              "description": "注册 desktop-repair 技能，提供以证据为先的修复手册，以及插件加载失败、包损坏、Windows EPERM 符号链接、配置覆盖损坏、启动超时、自建预设挂载失败六类双语故障处置。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Desktop repair",
+      "summary": "Repair-mode manual and six bilingual incident playbooks, bundled as a skill.",
+      "description": "Registers the desktop-repair skill with the evidence-first repair manual and the six incident playbooks (plugin load failures, package damage, Windows EPERM symlinks, corrupt overlays, startup timeouts, presets that fail to mount).",
+      "locales": {
+        "zh-CN": {
+          "displayName": "桌面修复",
+          "summary": "修复模式手册与六类双语故障处置，作为技能随包提供。",
+          "description": "注册 desktop-repair 技能，提供以证据为先的修复手册，以及插件加载失败、包损坏、Windows EPERM 符号链接、配置覆盖损坏、启动超时、自建预设挂载失败六类双语故障处置。"
+        }
+      }
+    }
+  }
+}
